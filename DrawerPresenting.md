@@ -22,10 +22,10 @@ func openDrawer(_ drawer: DrawerPresentable, animated: Bool)
 func closeDrawer(_ drawer: DrawerPresentable, animated: Bool)
 ```
 
-## changeDrawer(\_:offset:clamped:animated:)
+## changeDrawer(\_:offset:velocity:clamped:animated:)
 
 ``` swift
-func changeDrawer(_ drawer: DrawerPresentable, offset: Offset, clamped: Bool, animated: Bool)
+func changeDrawer(_ drawer: DrawerPresentable, offset: Offset, velocity: CGFloat, clamped: Bool, animated: Bool)
 ```
 
 ## willOpenDrawer(\_:)

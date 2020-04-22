@@ -6,10 +6,10 @@ public struct DrawerConfiguration
 
 ## Initializers
 
-### `init(gravity:initialOffset:allowedRange:adjustRange:isDraggable:isClosable:scrollView:)`
+### `init(gravity:initialOffset:allowedRange:adjustRange:isDraggable:isClosable:velocityTreshold:scrollView:)`
 
 ``` swift
-public init(gravity: Gravity = .bottom, initialOffset: Offset = 0, allowedRange: ClosedRange<Offset>, adjustRange: ((Offset) -> Offset)? = nil, isDraggable: Bool = true, isClosable: Bool = false, scrollView: UIScrollView? = nil)
+public init(gravity: Gravity = .bottom, initialOffset: Offset = 0, allowedRange: ClosedRange<Offset>, adjustRange: ((Offset) -> Offset)? = nil, isDraggable: Bool = true, isClosable: Bool = false, velocityTreshold: CGFloat = 200, scrollView: UIScrollView? = nil)
 ```
 
 ### `init(gravity:offset:isDraggable:isClosable:)`
@@ -76,4 +76,12 @@ When `true` the drawer can be dragged closed. It will close if the offset is bel
 
 ``` swift
 let isClosable: Bool
+```
+
+### `velocityTreshold`
+
+Speed with which user has to swipe to trigger closing a drawer without dragging all the way
+
+``` swift
+let velocityTreshold: CGFloat
 ```
